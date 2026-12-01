@@ -6,7 +6,7 @@
    "label": "Dietetyka, studia I stopnia stacjonarne, rok 1",
    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20I%20stopnia/Dietetyka%201%20rok%20I%20st%20ST%20%2823.11.2026%29.pdf",
    "updated": "2026-11-18",
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "status": "ok",
    "message": null,
    "pending_sha256": null,
@@ -25,7 +25,7 @@
    "label": "Dietetyka, studia I stopnia stacjonarne, rok 2",
    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20I%20stopnia/Dietetyka%202%20rok%20I%20st%20ST%20%2824.11.2026%29.pdf",
    "updated": "2026-11-23",
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "status": "not_enabled",
    "pending_sha256": "c497427a42fc318bcb33f9444fc718ba0f94b47403ee65b85f992836e0af447b",
    "message": "not reviewed yet (publish: false)",
@@ -41,7 +41,7 @@
    "label": "Dietetyka, studia I stopnia stacjonarne, rok 3",
    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20I%20stopnia/Dietetyka%203%20rok%20I%20st%20ST%20%2827.11.2026%29.pdf",
    "updated": "2026-11-27",
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "status": "not_enabled",
    "pending_sha256": "f469e8d567f685507d9628a3ee4989d1669d089f73be57a5ec6a76a69737e393",
    "message": "not reviewed yet (publish: false)",
@@ -57,7 +57,7 @@
    "label": "Dietetyka, studia I stopnia niestacjonarne, rok 1",
    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20I%20stopnia/Dietetyka%201%20rok%20I%20st%20NST%20%2813.11.2026%29.pdf",
    "updated": "2026-11-12",
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "status": "not_enabled",
    "pending_sha256": "60021f5cbdba5380f9f33b61db314d5f6120ce38a59a78d66c48e4ec64d57233",
    "message": "not reviewed yet (publish: false)",
@@ -73,7 +73,7 @@
    "label": "Dietetyka, studia I stopnia niestacjonarne, rok 2",
    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20I%20stopnia/Dietetyka%202%20rok%20I%20st%20NST%20%2823.11.2026%29.pdf",
    "updated": "2026-11-12",
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "status": "not_enabled",
    "pending_sha256": "218e1f6c0e7a8f674b18168e79d79e4891b24f5820f9fe40e07ee4739d2bf482",
    "message": "not reviewed yet (publish: false)",
@@ -89,7 +89,7 @@
    "label": "Dietetyka, studia I stopnia niestacjonarne, rok 3",
    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20I%20stopnia/Dietetyka%203%20rok%20I%20st%20NST%20%2810.11.2026%29.pdf",
    "updated": "2026-11-02",
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "status": "not_enabled",
    "pending_sha256": "7584380568ba5120616287d22722b2198ab3be2e71cf22f9465c5e60e34628ae",
    "message": "not reviewed yet (publish: false)",
@@ -103,17 +103,17 @@
   "dietetyka/II-st_ST_rok-1": {
    "id": "dietetyka/II-st_ST_rok-1",
    "label": "Dietetyka, studia II stopnia stacjonarne, rok 1",
-   "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20II%20stopnia/Dietetyka%201%20rok%20II%20st%20ST%20%2830.11.2026%29.pdf",
+   "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20II%20stopnia/Dietetyka%201%20rok%20II%20st%20ST%20%2801.12.2026%29.pdf",
    "updated": "2026-11-30",
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "status": "not_enabled",
-   "pending_sha256": "fb2df6016cdc4652ca97b5145653f1dc37002b8ee1ce1b8955695bd8ea037453",
+   "pending_sha256": "e19abda49c2474591453d20fec379e1ee533ebfbad418379894a8c7647eb5ce1",
    "message": "not reviewed yet (publish: false)",
    "download": {
-    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20II%20stopnia/Dietetyka%201%20rok%20II%20st%20ST%20%2830.11.2026%29.pdf",
-    "sha256": "fb2df6016cdc4652ca97b5145653f1dc37002b8ee1ce1b8955695bd8ea037453",
-    "etag": "\"6b0d75bd-a2dc8\"",
-    "last_modified": "Mon, 30 Nov 2026 13:10:21 GMT"
+    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20II%20stopnia/Dietetyka%201%20rok%20II%20st%20ST%20%2801.12.2026%29.pdf",
+    "sha256": "e19abda49c2474591453d20fec379e1ee533ebfbad418379894a8c7647eb5ce1",
+    "etag": "\"6b0ead7d-a2e2c\"",
+    "last_modified": "Tue, 01 Dec 2026 11:20:29 GMT"
    }
   },
   "dietetyka/II-st_ST_rok-2": {
@@ -121,7 +121,7 @@
    "label": "Dietetyka, studia II stopnia stacjonarne, rok 2",
    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20II%20stopnia/Dietetyka%202%20rok%20II%20st%20ST%20%2820.11.2026%29.pdf",
    "updated": "2026-11-06",
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "status": "not_enabled",
    "pending_sha256": "349357eaadaaac576651b992a92bc141fc21f3ab7733108071d58e6411f18896",
    "message": "not reviewed yet (publish: false)",
@@ -137,7 +137,7 @@
    "label": "Dietetyka, studia II stopnia niestacjonarne, rok 1",
    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20II%20stopnia/Dietetyka%201%20rok%20II%20st%20NST%20%2819.10.2026%29.pdf",
    "updated": "2026-10-16",
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "status": "not_enabled",
    "pending_sha256": "e749bd7119da8c7b8085fe2854920de4e2306caf359d439e9ef0faabca0b871c",
    "message": "not reviewed yet (publish: false)",
@@ -153,7 +153,7 @@
    "label": "Dietetyka, studia II stopnia niestacjonarne, rok 2",
    "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20II%20stopnia/Dietetyka%202%20rok%20II%20st%20NST%20%2805.10.2026%29.pdf",
    "updated": "2026-10-01",
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "status": "not_enabled",
    "pending_sha256": "8d0a0145adcd095d51f67b61b0ea5011ca7bc5a72aa9153563bd153d3ad8c2e5",
    "message": "not reviewed yet (publish: false)",
@@ -167,10 +167,10 @@
  },
  "pages": {
   "dietetyka": {
-   "checked_at": "2026-12-01T07:54:16+00:00",
+   "checked_at": "2026-12-01T22:28:31+00:00",
    "entries": 10,
    "unmatched_links": []
   }
  },
- "checked_at": "2026-12-01T07:54:16+00:00"
+ "checked_at": "2026-12-01T22:28:31+00:00"
 }
