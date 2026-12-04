@@ -1,5 +1,124 @@
 [
  {
+  "published_at": "2026-12-04T19:52:36+00:00",
+  "updated": "2026-12-04",
+  "sha256": "96aadc5ac7188f400c7ca2496aa6443e31173ff6aa1eaae2eb67e7ea141d6332",
+  "previous_sha256": "2151c3c97f42f73dfe55ee8f5129d7dddc51a2fdc0bb55f1d73c7022cefbf76d",
+  "added": [
+   {
+    "id": "de78df9c3544",
+    "date": "2026-12-15",
+    "start": "14:00",
+    "end": "14:45",
+    "title": "Spotkanie",
+    "kind": "other",
+    "room": null,
+    "partition": null,
+    "group": null,
+    "color": "#ffffff",
+    "notes": []
+   }
+  ],
+  "removed": [],
+  "changed": [
+   {
+    "before": {
+     "id": "d91c6c04cead",
+     "date": "2026-12-07",
+     "start": "08:00",
+     "end": "10:15",
+     "title": "Parazytologia",
+     "kind": "lecture",
+     "room": "G2.-102",
+     "partition": null,
+     "group": null,
+     "color": "#a6a6a6",
+     "notes": []
+    },
+    "after": {
+     "id": "d91c6c04cead",
+     "date": "2026-12-07",
+     "start": "08:00",
+     "end": "10:15",
+     "title": "Parazytologia",
+     "kind": "lecture",
+     "room": "G5.-102",
+     "partition": null,
+     "group": null,
+     "color": "#a6a6a6",
+     "notes": []
+    },
+    "fields": [
+     "room"
+    ]
+   },
+   {
+    "before": {
+     "id": "d1fd83ed197f",
+     "date": "2026-12-07",
+     "start": "15:30",
+     "end": "17:45",
+     "title": "Fizjologia człowieka",
+     "kind": "class",
+     "room": "G4.204",
+     "partition": 3,
+     "group": 1,
+     "color": "#00ffff",
+     "notes": []
+    },
+    "after": {
+     "id": "56acc75a0a9b",
+     "date": "2026-12-07",
+     "start": "13:15",
+     "end": "15:30",
+     "title": "Fizjologia człowieka",
+     "kind": "class",
+     "room": "G4.204",
+     "partition": 3,
+     "group": 1,
+     "color": "#00ffff",
+     "notes": []
+    },
+    "fields": [
+     "start",
+     "end"
+    ]
+   },
+   {
+    "before": {
+     "id": "d8b96bca8291",
+     "date": "2026-12-07",
+     "start": "13:15",
+     "end": "15:30",
+     "title": "Fizjologia człowieka",
+     "kind": "class",
+     "room": "G4.204",
+     "partition": 3,
+     "group": 2,
+     "color": "#00ffff",
+     "notes": []
+    },
+    "after": {
+     "id": "918298bb12b0",
+     "date": "2026-12-07",
+     "start": "15:30",
+     "end": "17:45",
+     "title": "Fizjologia człowieka",
+     "kind": "class",
+     "room": "G4.204",
+     "partition": 3,
+     "group": 2,
+     "color": "#00ffff",
+     "notes": []
+    },
+    "fields": [
+     "start",
+     "end"
+    ]
+   }
+  ]
+ },
+ {
   "published_at": "2026-11-23T14:24:13+00:00",
   "updated": "2026-11-18",
   "sha256": "2151c3c97f42f73dfe55ee8f5129d7dddc51a2fdc0bb55f1d73c7022cefbf76d",

@@ -4,11 +4,11 @@
  "label": "Dietetyka, studia I stopnia stacjonarne, rok 1",
  "title": "ROZKŁAD ZAJĘĆ - DIETETYKA - ROK 1 - SEMESTR 1 - STUDIA I STOPNIA - TRYB STACJONARNY - 2026/2027",
  "source": {
-  "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20I%20stopnia/Dietetyka%201%20rok%20I%20st%20ST%20%2823.11.2026%29.pdf",
-  "updated": "2026-11-18",
-  "sha256": "2151c3c97f42f73dfe55ee8f5129d7dddc51a2fdc0bb55f1d73c7022cefbf76d",
+  "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20I%20stopnia/Dietetyka%201%20rok%20I%20st%20ST%20%2803.12.2026%29.pdf",
+  "updated": "2026-12-04",
+  "sha256": "96aadc5ac7188f400c7ca2496aa6443e31173ff6aa1eaae2eb67e7ea141d6332",
   "label": "Dietetyka, studia I stopnia stacjonarne, rok 1",
-  "published_at": "2026-11-23T14:24:13+00:00"
+  "published_at": "2026-12-04T19:52:36+00:00"
  },
  "splits": [
   2,
@@ -2777,7 +2777,7 @@
    "end": "10:15",
    "title": "Parazytologia",
    "kind": "lecture",
-   "room": "G2.-102",
+   "room": "G5.-102",
    "partition": null,
    "group": null,
    "color": "#a6a6a6",
@@ -2810,7 +2810,7 @@
    "notes": []
   },
   {
-   "id": "d8b96bca8291",
+   "id": "56acc75a0a9b",
    "date": "2026-12-07",
    "start": "13:15",
    "end": "15:30",
@@ -2818,12 +2818,12 @@
    "kind": "class",
    "room": "G4.204",
    "partition": 3,
-   "group": 2,
+   "group": 1,
    "color": "#00ffff",
    "notes": []
   },
   {
-   "id": "d1fd83ed197f",
+   "id": "918298bb12b0",
    "date": "2026-12-07",
    "start": "15:30",
    "end": "17:45",
@@ -2831,7 +2831,7 @@
    "kind": "class",
    "room": "G4.204",
    "partition": 3,
-   "group": 1,
+   "group": 2,
    "color": "#00ffff",
    "notes": []
   },
@@ -3149,6 +3149,19 @@
    "partition": null,
    "group": null,
    "color": "#cc99ff",
+   "notes": []
+  },
+  {
+   "id": "de78df9c3544",
+   "date": "2026-12-15",
+   "start": "14:00",
+   "end": "14:45",
+   "title": "Spotkanie",
+   "kind": "other",
+   "room": null,
+   "partition": null,
+   "group": null,
+   "color": "#ffffff",
    "notes": []
   },
   {
