@@ -4,11 +4,11 @@
  "label": "Dietetyka, studia I stopnia stacjonarne, rok 1",
  "title": "ROZKŁAD ZAJĘĆ - DIETETYKA - ROK 1 - SEMESTR 1 - STUDIA I STOPNIA - TRYB STACJONARNY - 2026/2027",
  "source": {
-  "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20I%20stopnia/Dietetyka%201%20rok%20I%20st%20ST%20%2803.12.2026%29.pdf",
+  "url": "https://www.ur.edu.pl/files/user_directory/300/Dietetyka/Rozk%C5%82ady%20zaj%C4%99%C4%87/Studia%20I%20stopnia/Dietetyka%201%20rok%20I%20st%20ST%20%2808.12.2026%29.pdf",
   "updated": "2026-12-04",
-  "sha256": "96aadc5ac7188f400c7ca2496aa6443e31173ff6aa1eaae2eb67e7ea141d6332",
+  "sha256": "88219621161f1dfa77aa2f57cbaa501b40550d65b84c3dbc6f476684fbc766af",
   "label": "Dietetyka, studia I stopnia stacjonarne, rok 1",
-  "published_at": "2026-12-04T19:52:36+00:00"
+  "published_at": "2026-12-08T15:02:22+00:00"
  },
  "splits": [
   2,
@@ -3152,13 +3152,13 @@
    "notes": []
   },
   {
-   "id": "de78df9c3544",
+   "id": "93c6e87ab81f",
    "date": "2026-12-15",
    "start": "14:00",
    "end": "14:45",
-   "title": "Spotkanie",
+   "title": "Spotkanie z zasad bezpieczeństwa",
    "kind": "other",
-   "room": null,
+   "room": "A2.46",
    "partition": null,
    "group": null,
    "color": "#ffffff",

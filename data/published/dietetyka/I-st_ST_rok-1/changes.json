@@ -1,5 +1,42 @@
 [
  {
+  "published_at": "2026-12-08T15:02:22+00:00",
+  "updated": "2026-12-04",
+  "sha256": "88219621161f1dfa77aa2f57cbaa501b40550d65b84c3dbc6f476684fbc766af",
+  "previous_sha256": "96aadc5ac7188f400c7ca2496aa6443e31173ff6aa1eaae2eb67e7ea141d6332",
+  "added": [
+   {
+    "id": "93c6e87ab81f",
+    "date": "2026-12-15",
+    "start": "14:00",
+    "end": "14:45",
+    "title": "Spotkanie z zasad bezpieczeństwa",
+    "kind": "other",
+    "room": "A2.46",
+    "partition": null,
+    "group": null,
+    "color": "#ffffff",
+    "notes": []
+   }
+  ],
+  "removed": [
+   {
+    "id": "de78df9c3544",
+    "date": "2026-12-15",
+    "start": "14:00",
+    "end": "14:45",
+    "title": "Spotkanie",
+    "kind": "other",
+    "room": null,
+    "partition": null,
+    "group": null,
+    "color": "#ffffff",
+    "notes": []
+   }
+  ],
+  "changed": []
+ },
+ {
   "published_at": "2026-12-04T19:52:36+00:00",
   "updated": "2026-12-04",
   "sha256": "96aadc5ac7188f400c7ca2496aa6443e31173ff6aa1eaae2eb67e7ea141d6332",
